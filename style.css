@@ -83,6 +83,6 @@ footer a{text-decoration:none}footer a:hover{color:var(--brick)}
   .hero{background:linear-gradient(rgba(244,240,229,.95) 0%,rgba(244,240,229,.9) 62%,rgba(244,240,229,0) 100%),url(img/photos/village-perche.jpg) center bottom/auto 55% no-repeat var(--paper)}.hero .in{padding:48px 22px 240px}.strip{height:180px}
   td:first-child{width:auto}
 }
-.terrain img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.terrain img{width:100%;height:auto}
 @media(max-width:860px){.terrain{grid-template-columns:1fr 1fr}}
 .cover{width:260px;margin-top:28px;box-shadow:0 10px 28px rgba(0,0,0,.3)}
